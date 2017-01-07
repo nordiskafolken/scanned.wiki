@@ -1,6 +1,7 @@
 Alla JPG filer i "Book X"-mapparna är redo att OCRas.
 
 Så här gör man:
+
 1. Leta rätt på JPG-filen (bild) till kapitlet du ska maskin-inläsa.
 2. Öppna filen på http://www.onlineocr.net/
 3. Välj SWEDISH som språk
